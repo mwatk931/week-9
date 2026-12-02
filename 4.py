@@ -41,7 +41,7 @@ book2 = Book(title="To Kill a Mockingbird", author="Harper Lee")
 library = Library()
 library.add_book(book1)
 library.add_book(book2)
-print(type(library))
+
 library.display_books()
 library.borrow_book("To Kill a Mockingbird")
 library.display_books()
